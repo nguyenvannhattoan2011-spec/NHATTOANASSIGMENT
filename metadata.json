@@ -1,0 +1,6 @@
+{
+  "name": "LifeOS – Quản lý cá nhân",
+  "description": "Hệ điều hành cá nhân giúp quản lý công việc, thói quen, mục tiêu, thời gian, tài chính, sức khỏe và ghi chú trong một nơi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
